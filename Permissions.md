@@ -4,4 +4,4 @@ Permission to use /bis help - `boster.itemspawner.command.help`
 
 Permission to use /bis create - `boster.itemspawner.command.create`
 
-Permission to use /bis **<command>** `boster.itemspawner.command.<command>`
+Permission to use /bis `<command>` - `boster.itemspawner.command.<command>`
